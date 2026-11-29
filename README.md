@@ -8,7 +8,7 @@ and channel utilization.
 No analytics and no dependencies beyond the Android framework and Kotlin stdlib. The only network traffic is the Connection tester (ping/DNS/iPerf3), and only when you press its buttons.
 
 ## Install the ready-made APK
-1. Copy `ap-hunter.apk` to the phone (Android 8.0 / API 26 or newer).
+1. Download [`release/ap-hunter-v1.2.apk`](release/ap-hunter-v1.2.apk) and copy it to the phone (Android 8.0 / API 26 or newer).
 2. Open it, allow "Install unknown apps" for your file manager when asked.
 3. Launch **AP Hunter**, grant *Location* (and on Android 13+ *Nearby devices*), and make sure the
    phone's Location toggle is ON. Android hides Wi-Fi scan results otherwise.
