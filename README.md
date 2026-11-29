@@ -7,7 +7,9 @@ Cisco/Meraki APs, then walk to the one you need to replace with a hot/cold meter
 like a Geiger counter. Plus troubleshooting for SSID sprawl, co-/adjacent-channel interference
 and channel utilization.
 
-No analytics and no dependencies beyond the Android framework and Kotlin stdlib. The only netwo## Install the ready-made APK
+No analytics and no dependencies beyond the Android framework and Kotlin stdlib. The only network traffic is the Connection tester (ping/DNS/iPerf3), and only when you press its buttons.
+
+## Install the ready-made APK
 1. Download [`release/ap-hunter-v1.2.apk`](release/ap-hunter-v1.2.apk) and copy it to the phone (Android 8.0 / API 26 or newer).
 2. Open it, and allow "Install unknown apps" for your file manager when asked.
 3. Launch **AP Hunter** and allow **Location → Precise, While using the app** (on Android 13+, also *Nearby devices*).
@@ -125,9 +127,6 @@ findings fixed or new, per-channel changes, new or gone BSSIDs, and signal delta
 ### 📄 Export
 Health report as **PDF** (with the CPSX logo, findings, channel table and AP list) or CSV, and the full scan as CSV.
 Physical-AP grouping, saved notes and rogue status are included.
-
-ltas. |
-| **Export** | Health report as PDF (with logo) or CSV, and the full scan as CSV. |
 
 ## Honest limits (also shown in-app)
 * **No real spectrum analysis.** Stock Android only gives apps decoded Wi-Fi beacons, not raw RF, so
