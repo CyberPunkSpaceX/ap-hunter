@@ -1,0 +1,9 @@
+.gradle/
+build/
+build-manual/
+local.properties
+.idea/
+*.iml
+
+# throwaway release key: kept out of git, lives in the project files
+signing/
